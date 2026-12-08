@@ -43,27 +43,27 @@ body {
   visibility: hidden;
   /*hide fullpage slide arrows here only; not on gallery*/
 }
-#mainpage-section .nav {
-  position: absolute;
+.nav {
+  position: fixed;
   top: 30%;
   left: 20%;
   background: #363537;
   border: #363537;
   border-radius: 5px;
   padding: 10px;
-  z-index: 2;
+  z-index: 10000;
   animation: fade-in 5s 1;
 }
-#mainpage-section .nav .nav-item {
+.nav .nav-item {
   cursor: pointer;
   font-size: 24px;
 }
-#mainpage-section .nav .nav-item a {
+.nav .nav-item a {
   color: #D0CCD0;
   text-decoration: none;
   transition: color 0.5s linear;
 }
-#mainpage-section .nav .nav-item a:hover {
+.nav .nav-item a:hover {
   color: #06F;
 }
 @keyframes fade-in {
@@ -78,7 +78,7 @@ body {
   #mainpage-section {
     /* For mobile phones: */
   }
-  #mainpage-section .nav {
+  .nav {
     left: 5%;
   }
 }
@@ -426,7 +426,8 @@ body {
 }
 #contact-form-wrapper #contact-form-content #contact-form-title #contact-form-title-content p a {
   color: inherit;
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
   transition: color 0.3s linear;
 }
 #contact-form-wrapper #contact-form-content #contact-form-title #contact-form-title-content a:hover {
@@ -589,4 +590,34 @@ body {
 
 #feedly-mini {
   visibility: hidden;
+}
+
+/* Section headings and site footer */
+.section-heading {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 6px;
+}
+#bio-heading {
+  color: #363537;
+  margin: 40px 50px 0 50px;
+}
+#gallery-heading {
+  position: absolute;
+  top: 24px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #D0CCD0;
+  z-index: 5;
+}
+#site-footer {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8a8789;
 }/*# sourceMappingURL=stylesheet.css.map */
