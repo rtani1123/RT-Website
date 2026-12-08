@@ -4,7 +4,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="utf-8">
   <meta name="title" content="Ryan Tani, Conductor">
-  <meta name="description" content="Ryan Tani, Conductor">
+  <meta name="description" content="Ryan Tani is Associate Conductor of the Milwaukee Symphony Orchestra. Bio, photos, and contact information.">
   <meta name="author" content="Ryan Tani">
   <title>Ryan Tani, Conductor</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fullPage.js/4.0.9/fullpage.min.css"
@@ -19,18 +19,15 @@
 
 <body>
   <div><a href="#home" id="home-link">Home</a></div>
+  <div class="nav">
+    <div class="nav-item"><a href="#bio">bio</a></div>
+    <div class="nav-item"><a href="#gallery">gallery</a></div>
+    <div class="nav-item"><a href="#contact">contact</a></div>
+  </div>
   <div id="home-wrapper">
 
     <!--This section below is the HOME page and NAV-->
     <div class="section" id="mainpage-section">
-      <div class="nav">
-        <div class="nav-item"><a href="#bio">bio</a></div>
-        <!--<div class="nav-item"><a href="#video">video</a></div> -->
-        <div class="nav-item"><a href="#gallery">gallery</a></div>
-        <!--<div class="nav-item"><a href="#repertoire">repertoire</a></div> -->
-        <div class="nav-item"><a href="#contact">contact</a></div>
-      </div>
-
       <!--This content below is the ABOUT section-->
       <div id="about-wrapper">
         <div id="about-name-wrapper">
@@ -45,6 +42,7 @@
 
     <!--This section below is the BIO page-->
     <div class="section" style="background-color:#fff;">
+      <div class="section-heading" id="bio-heading">bio</div>
       <div id="bio-section">
         <div id="bio-photo">
           <img src="images/20240410_MSO_Education-140.jpg"></img>
@@ -101,6 +99,7 @@
 -->
     <!--This content below is the GALLERY-->
     <div class="section" style="background-color:black;">
+      <div class="section-heading" id="gallery-heading">gallery</div>
       <div id="gallery-wrapper">
         <img class="slide" src="images/20231026_MSO_Education-106.jpg">
         <img class="slide" src="images/20240315_Nothin' But the Blues-134.jpg">
@@ -370,6 +369,7 @@
           </div> -->
         </div>
       </div>
+      <div id="site-footer">&copy; 2026 Ryan Tani</div>
     </div>
   </div>
   <script src=" https://cdnjs.cloudflare.com/ajax/libs/fullPage.js/4.0.9/fullpage.min.js"
@@ -381,7 +381,7 @@
     //fullpage.js initialization for the id 'home-wrapper' at the top
     new fullpage('#home-wrapper', {
       anchors: ['home', 'bio', 'gallery', 'contact'],
-      navigationTooltips: ['Home', 'Bio', 'Gallery', 'Contact Form'],
+      navigationTooltips: ['Home', 'Bio', 'Gallery', 'Contact'],
       navigation: true,
       navigationPosition: 'right',
     })
